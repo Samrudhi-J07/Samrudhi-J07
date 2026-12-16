@@ -1,18 +1,16 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Samrudhi-J07&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=Samrudhi-J07\&label=Profile%20Views\&color=blue\&style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Samrudhi-J07&label=Profile%20Views&color=blue&style=for-the-badge"/>
+</p>
 
-\<h1 align="center">Hi 👋, I'm Samrudhi Jadhav\</h1>
+<h1 align="center">Hi 👋, I'm Samrudhi Jadhav</h1>
 
-\<h3 align="center">
-&#x20; AI & Data Science Student | Data Analyst | AI/ML Engineer | Generative AI Developer
-\</h3>
+<h3 align="center">
+AI & Data Science Student | Data Analyst | AI/ML Engineer | Generative AI Developer
+</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub!;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=23\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=850\&lines=Welcome+to+my+GitHub!;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications)"/>
-\</p>
-
----
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub!;Data+Analytics;Machine+Learning;Generative+AI+%7C+LLMs+%7C+RAG"/>
+</p>
 
 ## 👩‍💻 About Me
 
