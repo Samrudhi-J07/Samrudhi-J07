@@ -669,6 +669,50 @@ Exploring AWS Cloud technologies, modern application development and the cloud d
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=Turning+Data+Into+Insights;Building+AI+For+Tomorrow;Learning+Today%2C+Innovating+Tomorrow;Think+Big.+Build+Smart.+Keep+Growing."/>
 
+
+<!-- DEVELOPER INSPIRATION -->
+<h2 align="center">💫 DEVELOPER INSPIRATION</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=1200&color=36BCF7&center=true&vCenter=true&width=850&lines=Code+with+passion.+Build+with+purpose.;Great+developers+are+great+problem+solvers.;Every+bug+is+an+opportunity+to+learn.;Think+Big.+Code+Smart.+Keep+Innovating.;Dream+in+Ideas%2C+Build+in+Code." alt="Developer Quotes Animation"/>
+</p>
+
+<p align="center">
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+    alt="Random Developer Quote"
+    width="85%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark"
+    alt="Inspirational Programming Quote"
+    width="45%"
+  />
+</p>
+
+---
+
+<h3 align="center">👩‍💻 THINK • CODE • INNOVATE</h3>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="Developer Coding Animation"/>
+</p>
+
+<p align="center">
+  <b>✨ Turning Ideas into Innovation, One Line of Code at a Time ✨</b>
+</p>
+
+<hr/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1;Never+Stop+Innovating+%E2%9C%A8" />
+</p>
+
+
+
 ### ✨ My Motto
 
 **Turning Data into Insights | Building AI for Tomorrow**
