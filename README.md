@@ -548,6 +548,27 @@ Savitribai Phule Pune University (SPPU)
 
 ---
 
+<!-- 13 | GITHUB CONTRIBUTION ACTIVITY -->
+<h2 align="center">📈 13 | GITHUB CONTRIBUTION ACTIVITY</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Samrudhi-J07&bg_color=0d1117&color=36BCF7&line=00D9A6&point=FFFFFF&area=true&hide_border=true"
+    alt="Samrudhi's GitHub Activity Graph"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/36BCF7/Samrudhi-J07"
+    alt="GitHub Contribution Calendar"
+    width="95%"
+  />
+</p>
+
+<hr/>
+
 <!-- ========================================================= -->
 <!--                    PINNED PROJECTS                         -->
 <!-- ========================================================= -->
