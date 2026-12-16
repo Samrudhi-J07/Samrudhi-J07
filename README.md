@@ -1,18 +1,21 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00C9FF&height=230&section=header&text=Samrudhi%20Jadhav&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Generative%20AI&descSize=17&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,45:4B0082,100:00C9FF&height=240&section=header&text=Samrudhi%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Generative%20AI&descSize=17&descAlignY=58)
 
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Samrudhi-J07&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge)
+![GitHub Followers](https://img.shields.io/github/followers/Samrudhi-J07?label=Followers&style=for-the-badge&color=blue)
+![GitHub Stars](https://img.shields.io/github/stars/Samrudhi-J07?label=Total%20Stars&style=for-the-badge&color=purple)
 
 # Hi 👋, I'm Samrudhi Jadhav
 
-### AI & Data Science Student | Data Analyst | AI/ML Engineer
+### AI & Data Science Student | Data Analyst | AI/ML Engineer | Generative AI Developer
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Building+Intelligent+AI+Applications;Data+Analytics+%7C+Machine+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Turning+Ideas+into+Real+World+Projects)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;Building+Intelligent+AI+Applications;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Turning+Ideas+Into+Real+World+Solutions)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samrudhi-j07.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Samrudhi-J07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samrudhi-J07)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/samrudhi1016)
 
 </div>
 
@@ -21,37 +24,127 @@
 ## 👩‍💻 About Me
 
 - 🎓 Final-year B.E. Artificial Intelligence & Data Science student.
-- 🏆 CGPA: **9.71/10** | Graduation: 2027.
-- 💼 Completed two Data Science and Machine Learning internships.
-- 🤖 Interested in Generative AI, LLMs, NLP and Machine Learning.
-- 📊 Experienced in Power BI, SQL, Python and Business Intelligence.
-- 🚀 Building full-stack AI applications using React and FastAPI.
-- 🌱 Exploring AI Agents, RAG systems and intelligent automation.
+- 🏆 Academic CGPA: **9.71/10**.
+- 📅 Expected Graduation: **2027**.
+- 💼 Completed internships in Data Science and Machine Learning.
+- 📊 Interested in Data Analytics, Business Intelligence and Data Visualization.
+- 🤖 Passionate about Artificial Intelligence, Machine Learning and Deep Learning.
+- 🧠 Exploring Generative AI, LLMs, RAG and AI Agents.
+- 💻 Building practical AI applications using Python, React and FastAPI.
+- ☁️ Exploring AWS Cloud technologies.
 
-**My Mission:** Transform data into meaningful insights and build intelligent solutions that solve real-world problems.
+**My Objective:** To transform complex data into meaningful insights and build intelligent AI-powered solutions that solve real-world problems.
+
+---
+
+## 🎯 What I Do
+
+<table>
+<tr>
+<td width="50%">
+
+### 📊 Data Analytics
+- Data Cleaning
+- Data Wrangling
+- Exploratory Data Analysis
+- SQL Analytics
+- Power BI Dashboards
+- Business Intelligence
+- KPI Development
+
+</td>
+<td width="50%">
+
+### 🤖 Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Predictive Modeling
+- Natural Language Processing
+- Generative AI
+- Large Language Models
+- Retrieval-Augmented Generation
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🧠 AI Application Development
+- LLM Integration
+- AI Assistants
+- Voice AI Applications
+- Semantic Search
+- Embeddings
+- AI Agents
+- Intelligent Automation
+
+</td>
+<td width="50%">
+
+### 🌐 Software Development
+- Python Development
+- FastAPI and REST APIs
+- React Applications
+- Database Integration
+- Backend Development
+- Full-Stack Applications
+- Application Deployment
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Internship Experience
 
-### 🔹 Data Science & Machine Learning Intern
-**Globe Creater Services LLP | June 2026 – August 2026**
+### 1. Data Science & Machine Learning Intern
 
-📍 Kothrud, Pune | On-site
+**Globe Creater Services LLP**
 
-- Cleaned and preprocessed structured datasets using Python, Pandas and NumPy.
-- Performed Exploratory Data Analysis using Matplotlib and Pandas.
+📅 June 2026 – August 2026 | 📍 Kothrud, Pune | On-site
+
+- Performed data cleaning and preprocessing using Python, Pandas and NumPy.
+- Conducted Exploratory Data Analysis (EDA) on structured datasets.
 - Developed regression and classification models using Scikit-learn.
-- Created visualizations to communicate analytical findings.
-- Collaborated with mentors to optimize machine learning models.
+- Applied feature engineering and statistical analysis.
+- Created data visualizations to communicate analytical findings.
+- Worked on practical Data Science and Machine Learning tasks.
 
-### 🔹 Data Science Intern
-**SparkIIT | January 2026 – April 2026**
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Scikit-learn.
 
-- Preprocessed real-world datasets and performed feature engineering.
-- Conducted EDA using Python, Pandas and NumPy.
-- Built and evaluated regression and classification models.
-- Cleaned, transformed and visualized datasets for analytical reporting.
+### 2. Data Science Intern
+
+**SparkIIT**
+
+📅 January 2026 – April 2026 | Remote/Hybrid
+
+- Worked on data preprocessing and transformation.
+- Performed exploratory data analysis.
+- Applied Python libraries for data analysis.
+- Explored machine learning techniques and model evaluation.
+- Developed practical analytical skills through project-based tasks.
+
+**Technologies:** Python, Pandas, NumPy, Machine Learning.
+
+### 3. AI Trainee – Future Skills Program
+
+**Honeywell Future Skills Edge | BharatCares**
+
+📅 February 2026 – March 2026
+
+- Completed an AI-focused learning program.
+- Explored Artificial Intelligence concepts and practical applications.
+- Worked on a capstone-based learning experience.
+
+### 4. AI/ML Geodata Analytics Training
+
+**IIRS – ISRO**
+
+📅 August 2026
+
+- Explored AI and Machine Learning applications in geospatial analytics.
+- Studied AI/ML applications in hydro-informatics.
 
 ---
 
@@ -61,57 +154,70 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### 📊 Data Analytics & Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-- SQL: Joins, Window Functions, CTEs
-- ETL, Data Cleaning and Data Wrangling
-- Exploratory Data Analysis (EDA)
-- Feature Engineering and Statistical Analysis
-- KPI Development, DAX and Dashboard Design
+- SQL Joins, CTEs and Window Functions
+- Data Cleaning and Data Wrangling
+- Exploratory Data Analysis
+- Feature Engineering
+- Statistical Analysis
+- DAX and KPI Development
+- Dashboard Design and Data Visualization
 
 ### 🤖 Machine Learning & Deep Learning
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
-- Regression, Classification and Clustering
-- CNN, ANN and Model Evaluation
-- Pandas, NumPy and Matplotlib
+- Regression and Classification
+- Clustering
+- CNN and ANN
+- Model Evaluation
+- Predictive Modeling
+- Data Preprocessing
 
 ### 🧠 Generative AI & NLP
 
 ![GenAI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- Prompt Engineering and Embeddings
-- Semantic Search, TF-IDF and Cosine Similarity
-- Transformers, BERT, BART and Whisper
+- Prompt Engineering
+- Embeddings and Semantic Search
+- Transformers
+- BERT, BART and Whisper
+- TF-IDF and Cosine Similarity
+- AI Agents and Intelligent Automation
 
-### ⚙️ Frameworks & Development
+### 🌐 Frameworks & Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-- REST APIs
-- Full-Stack Development
-- React and TypeScript
+- REST API Development
+- Frontend and Backend Integration
+- Full-Stack Application Development
 
-### 🗄️ Databases & Tools
+### 🗄️ Databases & Developer Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -121,79 +227,105 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-- MySQL, PostgreSQL, MongoDB, SQLite, ChromaDB
-- Git, GitHub, VS Code
-- Jupyter Notebook, Google Colab
+- ChromaDB
+- Jupyter Notebook
+- Google Colab
+- Git and GitHub
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 IntelliInsight AI Platform
+### 🎙️ 1. VaaniFlow AI – Voice-First AI Assistant
 
-**React | FastAPI | Python | PostgreSQL | RAG | LLMs**
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square)
 
-- Developed a decision intelligence platform for natural-language business analytics.
-- Integrated RAG and LLMs for intelligent data interaction.
-- Implemented semantic search, forecasting and automated insights.
-- Integrated dashboards and REST APIs into a full-stack application.
+**Tech Stack:** React, TypeScript, FastAPI, Gemini, Groq, Edge TTS, SQLite.
 
-### 2. 🎙️ VaaniFlow AI
+- Developed a voice-first conversational AI assistant.
+- Integrated speech recognition, LLM responses and text-to-speech.
+- Implemented conversation memory and conversation management.
+- Integrated Google OAuth authentication.
+- Added AI image generation and web search integrations.
+- Developed a modern interactive frontend with a voice interface.
 
-**React | TypeScript | FastAPI | Gemini | Groq**
+[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Samrudhi-J07/VaaniFlow-AI)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://vaani-flow-ai.vercel.app/)
 
-- Built a voice-first AI assistant with real-time voice interaction.
-- Implemented conversational memory and intelligent responses.
-- Integrated LLM, speech, search and image-generation APIs.
-- Implemented Google OAuth authentication and conversation management.
+### 📞 2. AI Calling Platform
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Samrudhi-J07/VaaniFlow-AI)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://vaani-flow-ai.vercel.app/)
+**Tech Stack:** Python, FastAPI, LiveKit, Groq, Deepgram, RAG.
 
-### 3. 📊 Sales & Operations Analytics
+- Developed a real-time AI voice calling application.
+- Integrated speech-to-text and language model services.
+- Explored real-time voice interaction and AI-powered communication.
+- Designed an architecture for conversational AI applications.
 
-**Power BI | DAX | Excel**
+[GitHub Repository](https://github.com/Samrudhi-J07/AI-Calling-Platform)
 
-- Developed interactive Power BI dashboards.
-- Analyzed sales, revenue, customer trends and product performance.
-- Built Uber ride demand and operational analytics dashboards.
-- Designed KPIs, DAX measures, slicers and dynamic visualizations.
+### 📊 3. Uber Ride Analysis Dashboard
 
-### 4. 🧠 Brain Tumor Detection
+**Tech Stack:** Power BI, Excel, Data Analytics.
 
-**Python | TensorFlow | Keras | OpenCV**
+- Analyzed ride trends and operational performance.
+- Developed interactive visualizations and KPIs.
+- Explored demand patterns and business insights.
 
-- Developed a CNN-based deep learning model to classify brain tumors from MRI images.
-- Applied image preprocessing and deep learning techniques.
-- Compared optimization algorithms to improve classification accuracy.
+### 🛒 4. Blinkit Sales Dashboard
+
+**Tech Stack:** Power BI, DAX, Excel.
+
+- Created an interactive sales analytics dashboard.
+- Analyzed product performance and sales trends.
+- Designed business KPIs and visual reports.
+
+### 🎬 5. Movie Recommendation System
+
+**Tech Stack:** Python, NLP, Machine Learning.
+
+- Developed a content-based recommendation system.
+- Applied text processing and similarity techniques.
+- Explored recommendation algorithms.
+
+### 🧠 6. Brain Tumor Detection
+
+**Tech Stack:** Python, CNN, TensorFlow, Keras, OpenCV.
+
+- Developed an image classification project using deep learning.
+- Applied image preprocessing and CNN techniques.
+- Explored medical image classification.
 
 ### 💡 Other Projects
 
-- 🚖 Uber Ride Analysis Dashboard – Power BI
-- 🛒 Blinkit Sales Dashboard – Power BI
-- 🎬 Movie Recommendation System – NLP
-- 🍺 Alcohol Detection Smart Vehicle – Python
-- 🌱 Digital Carbon Footprint Tracker – Power BI and SQL
-- 💊 Drug Inventory & Supply Chain Tracking System – Python and Streamlit
+- 🍺 Alcohol Detection Smart Vehicle – Python.
+- 💊 Drug Inventory & Supply Chain Tracking System – Python, Streamlit.
+- 🌱 Digital Carbon Footprint Tracker – Power BI, SQL.
+- 📈 Student Performance Analysis – Python, Machine Learning.
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏆 Certifications & Learning
 
-- 🟢 NVIDIA – AI for All: From Basics to GenAI Practice (2026)
-- 🛰️ IIRS–ISRO – AI/ML for Hydro-Informatics (2026)
-- 🤖 Honeywell – AI & Machine Learning Program
-- 📘 IBM SkillsBuild:
-  - Getting Started with Artificial Intelligence
-  - Mastering the Art of Prompting
-  - Large Language Model Basics
-- 📊 Deloitte – Data Analytics Job Simulation
+- NVIDIA – AI for All: From Basics to GenAI Practice.
+- IIRS–ISRO – AI/ML for Hydro-Informatics.
+- Honeywell Future Skills Edge – AI Trainee Program.
+- IBM SkillsBuild – Getting Started with Artificial Intelligence.
+- IBM SkillsBuild – Mastering the Art of Prompting.
+- IBM SkillsBuild – Large Language Model Basics.
+- Deloitte – Data Analytics Job Simulation.
+- Edunet Foundation, AICTE and Shell – Project-Based Learning.
 
-### 🏅 Hackathons & Activities
+---
 
-- Smart India Hackathon 2024 – Participant.
-- Smart India Hackathon 2025 – Participant.
-- College Table Tennis Tournament – Runner-Up, April 2026.
+## 🥇 Achievements & Activities
+
+- 🏅 College Table Tennis Tournament – Runner-Up.
+- 🚀 Smart India Hackathon 2024 – Participant.
+- 🚀 Smart India Hackathon 2025 – Participant.
+- 💡 Participated in technical learning programs and industry-oriented internships.
+- ☁️ AWS Builder Center – Exploring cloud technologies and developer communities.
 
 ---
 
@@ -204,12 +336,28 @@
 Marathwada Mitramandal's Institute of Technology (MMIT)  
 Savitribai Phule Pune University (SPPU)
 
-| Details | Information |
+| Academic Details | Information |
 |:---|:---|
 | Degree | B.E. Artificial Intelligence & Data Science |
-| Graduation | 2027 |
+| Graduation Year | 2027 |
 | CGPA | **9.71/10** |
 | University | SPPU |
+
+---
+
+## 🎯 Currently Exploring
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/Advanced_RAG-00897B?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA-007ACC?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS_Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+- Advanced Machine Learning and Deep Learning.
+- Generative AI and LLM application development.
+- RAG pipelines and vector databases.
+- AI Agents and multi-agent systems.
+- Data Structures and Algorithms.
+- Cloud computing and application deployment.
 
 ---
 
@@ -217,7 +365,7 @@ Savitribai Phule Pune University (SPPU)
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samrudhi-J07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samrudhi-J07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samrudhi-J07&layout=compact&theme=tokyonight&hide_border=true)
 
@@ -225,7 +373,7 @@ Savitribai Phule Pune University (SPPU)
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
@@ -235,7 +383,7 @@ Savitribai Phule Pune University (SPPU)
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake Animation
 
 <div align="center">
 
@@ -247,13 +395,35 @@ Savitribai Phule Pune University (SPPU)
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Samrudhi-J07&theme=tokyo-night&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Samrudhi-J07&theme=tokyo-night&hide_border=true&area=true)
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Samrudhi-J07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4)
+
+</div>
+
+---
+
+## 📌 Featured Repository
+
+<div align="center">
+
+[![VaaniFlow AI](https://github-readme-stats.vercel.app/api/pin/?username=Samrudhi-J07&repo=VaaniFlow-AI&theme=tokyonight&hide_border=true)](https://github.com/Samrudhi-J07/VaaniFlow-AI)
+
+[![AI Calling Platform](https://github-readme-stats.vercel.app/api/pin/?username=Samrudhi-J07&repo=AI-Calling-Platform&theme=tokyonight&hide_border=true)](https://github.com/Samrudhi-J07/AI-Calling-Platform)
+
+</div>
 
 ---
 
 ## ☁️ AWS Builder Center
 
-Exploring AWS Cloud technologies and continuously learning about cloud computing and modern application development.
+Exploring AWS Cloud technologies and connecting with the developer community.
 
 <div align="center">
 
@@ -268,9 +438,11 @@ Exploring AWS Cloud technologies and continuously learning about cloud computing
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)
+
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/samrudhi1016)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samrudhi-j07.github.io/portfolio/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samrudhi-J07)
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samrudhi.jadhav071023@gmail.com)
@@ -285,16 +457,24 @@ Exploring AWS Cloud technologies and continuously learning about cloud computing
 
 📊 **Kaggle:** https://www.kaggle.com/samrudhi1016
 
+🐙 **GitHub:** https://github.com/Samrudhi-J07
+
+---
+
+## 💬 Developer Quote
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
 ---
 
 <div align="center">
 
-### 💜 My Motto
+### 💜 Thanks for visiting my GitHub Profile!
 
 **Turning Data into Insights | Building AI for Tomorrow**
 
 *Learn continuously. Build meaningfully. Innovate fearlessly.*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00C9FF&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090979,45:4B0082,100:00C9FF&height=150&section=footer)
 
 </div>
