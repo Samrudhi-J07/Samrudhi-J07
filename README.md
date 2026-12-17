@@ -1,75 +1,23 @@
-\<!-- ========================================================= -->
 
-\<!--              PREMIUM ANIMATED GITHUB HERO                -->
 
-\<!-- ========================================================= -->
-
-\<div align="center">
-
-\<!-- ANIMATED GRADIENT HEADER -->
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:101B4D,55:4B0082,80:0077B6,100:00D4FF&height=270&section=header&text=SAMRUDHI%20JADHAV&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE%20%7C%20GENERATIVE%20AI&descSize=15&descAlignY=58&descColor=E0F7FF](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,25:101B4D,55:4B0082,80:0077B6,100:00D4FF\&height=270\&section=header\&text=SAMRUDHI%20JADHAV\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=36\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE%20%7C%20GENERATIVE%20AI\&descSize=15\&descAlignY=58\&descColor=E0F7FF)"/>
+\<div align="center"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=800\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=AI+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications)" />
 
 \<br/>
 
-\<!-- ANIMATED TYPING EFFECT -->
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=700&color=00D4FF&center=true&vCenter=true&width=900&height=65&lines=Welcome+to+my+GitHub+Profile!;AI+%26+Data+Science+Engineering+Student;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Exploring+AI+Agents+%26+Intelligent+Systems;Building+Real-World+AI+Applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=22\&duration=2200\&pause=700\&color=00D4FF\&center=true\&vCenter=true\&width=900\&height=65\&lines=Welcome+to+my+GitHub+Profile!;AI+%26+Data+Science+Engineering+Student;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Exploring+AI+Agents+%26+Intelligent+Systems;Building+Real-World+AI+Applications)"/>
+\<img src="[https://komarev.com/ghpvc/?username=Samrudhi-J07&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=Samrudhi-J07\&style=for-the-badge\&color=blueviolet)"/> \<img src="[https://img.shields.io/github/followers/Samrudhi-J07?style=for-the-badge&color=0077B6](https://img.shields.io/github/followers/Samrudhi-J07?style=for-the-badge\&color=0077B6)"/>
 
 \<br/>\<br/>
 
-\<!-- PROFILE STATISTICS -->
-
-\<img src="[https://komarev.com/ghpvc/?username=Samrudhi-J07&label=PROFILE+VISITORS&color=00D4FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Samrudhi-J07\&label=PROFILE+VISITORS\&color=00D4FF\&style=for-the-badge)"/>
-\<img src="[https://img.shields.io/github/followers/Samrudhi-J07?label=FOLLOWERS&color=7B2FF7&style=for-the-badge&logo=github](https://img.shields.io/github/followers/Samrudhi-J07?label=FOLLOWERS\&color=7B2FF7\&style=for-the-badge\&logo=github)"/>
-\<img src="[https://img.shields.io/github/stars/Samrudhi-J07?label=TOTAL+STARS&color=0077B6&style=for-the-badge&logo=github](https://img.shields.io/github/stars/Samrudhi-J07?label=TOTAL+STARS\&color=0077B6\&style=for-the-badge\&logo=github)"/>
-
-\<br/>\<br/>
-
-\<!-- SOCIAL LINKS -->
-
-\<a href="[https://samrudhi-j07.github.io/portfolio/](https://samrudhi-j07.github.io/portfolio/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20Website-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-7B2FF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/Samrudhi-J07](https://github.com/Samrudhi-J07)">
-\<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:samrudhi.jadhav071023\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<!-- ANIMATED DIVIDER -->
-
-\<img width="80%" src="[https://user-images.githubusercontent.com/74038190/212897000-7c7c7c7c.gif](https://user-images.githubusercontent.com/74038190/212897000-7c7c7c7c.gif)"/>
-
-\<br/>
+\<a href="[https://samrudhi-j07.github.io/portfolio/](https://samrudhi-j07.github.io/portfolio/)">Portfolio\</a> ·
+\<a href="[https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)">LinkedIn\</a> ·
+\<a href="[https://github.com/Samrudhi-J07](https://github.com/Samrudhi-J07)">GitHub\</a> ·
+\<a href="mailto\:samrudhi.jadhav071023\@gmail.com">Email\</a>
 
 \<h3>✦ THINK. BUILD. INNOVATE. ✦\</h3>
 
-\<p>
 \<i>Transforming ideas into intelligent solutions through AI, Data and Technology.\</i>
-\</p>
-
-\<br/>
-
-\<!-- TECHNICAL INTERESTS -->
-
-\<img src="[https://img.shields.io/badge/Artificial%20Intelligence-0A192F?style=flat-square&logo=openai&logoColor=00D4FF](https://img.shields.io/badge/Artificial%20Intelligence-0A192F?style=flat-square\&logo=openai\&logoColor=00D4FF)"/> \<img src="[https://img.shields.io/badge/Machine%20Learning-14213D?style=flat-square&logo=scikitlearn&logoColor=orange](https://img.shields.io/badge/Machine%20Learning-14213D?style=flat-square\&logo=scikitlearn\&logoColor=orange)"/> \<img src="[https://img.shields.io/badge/Generative%20AI-301050?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Generative%20AI-301050?style=flat-square\&logo=googlegemini\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Data%20Analytics-003B46?style=flat-square&logo=powerbi&logoColor=yellow](https://img.shields.io/badge/Data%20Analytics-003B46?style=flat-square\&logo=powerbi\&logoColor=yellow)"/>
-
-\<br/>\<br/>
 
 \</div>
-
-\<!-- ========================================================= -->
-
-\<!--                    END HERO SECTION                       -->
-
-\<!-- ========================================================= -->
 
 
 <!-- ========================================================= -->
