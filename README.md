@@ -1,34 +1,56 @@
+```html
 <!-- ========================================================= -->
-<!--                  ANIMATED HERO SECTION                   -->
+<!--              PREMIUM ANIMATED GITHUB HERO                -->
 <!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,35:4B0082,70:0077B6,100:00C9FF&height=250&section=header&text=SAMRUDHI%20JADHAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20GENERATIVE%20AI&descSize=18&descAlignY=58"/>
+<!-- Animated Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:101B4D,55:4B0082,80:0077B6,100:00D4FF&height=270&section=header&text=SAMRUDHI%20JADHAV&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE%20%7C%20GENERATIVE%20AI&descSize=15&descAlignY=57&descColor=E0F7FF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;AI+%26+Data+Science+Enthusiast;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Intelligent+Real-World+Applications" />
+<!-- Animated Typing Text -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2200&pause=700&color=00D4FF&center=true&vCenter=true&width=900&height=65&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;AI+%26+Data+Science+Engineering+Student;Turning+Data+into+Meaningful+Insights;Building+Intelligent+AI-Powered+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Exploring+AI+Agents+%26+Real-World+Solutions"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Samrudhi-J07&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/Samrudhi-J07?label=FOLLOWERS&style=for-the-badge&color=0077B6"/>
-<img src="https://img.shields.io/github/stars/Samrudhi-J07?label=TOTAL%20STARS&style=for-the-badge&color=8A2BE2"/>
+<!-- Profile Metrics -->
+<img src="https://komarev.com/ghpvc/?username=Samrudhi-J07&label=PROFILE%20VISITORS&color=00D4FF&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/Samrudhi-J07?label=GITHUB%20FOLLOWERS&color=7B2FF7&style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/stars/Samrudhi-J07?label=TOTAL%20STARS&color=0077B6&style=for-the-badge&logo=github"/>
 
 <br/><br/>
 
+<!-- Social Connections -->
 <a href="https://samrudhi-j07.github.io/portfolio/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-Visit_My_Website-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Samrudhi-J07">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:samrudhi.jadhav071023@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<!-- Animated Divider -->
+<img width="75%" src="https://user-images.githubusercontent.com/74038190/212897000-7c7c7c7c.gif"/>
+
+### ✦ THINK. BUILD. INNOVATE. ✦
+
+**Exploring the intersection of Artificial Intelligence, Data, and Technology.**
+
+<br/>
 
 </div>
 
----
+<!-- ========================================================= -->
+<!--                    END HERO SECTION                       -->
+<!-- ========================================================= -->
+```
 
 <!-- ========================================================= -->
 <!--                       ABOUT ME                            -->
