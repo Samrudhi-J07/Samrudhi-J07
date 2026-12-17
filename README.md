@@ -1,23 +1,34 @@
+<!-- ========================================================= -->
+<!--                  ANIMATED HERO SECTION                   -->
+<!-- ========================================================= -->
 
+<div align="center">
 
-\<div align="center"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=800\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=AI+%26+Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Real-World+AI+Applications)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,35:4B0082,70:0077B6,100:00C9FF&height=250&section=header&text=SAMRUDHI%20JADHAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20GENERATIVE%20AI&descSize=18&descAlignY=58"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;AI+%26+Data+Science+Enthusiast;Data+Analytics+%7C+Business+Intelligence;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Building+Intelligent+Real-World+Applications" />
 
-\<img src="[https://komarev.com/ghpvc/?username=Samrudhi-J07&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=Samrudhi-J07\&style=for-the-badge\&color=blueviolet)"/> \<img src="[https://img.shields.io/github/followers/Samrudhi-J07?style=for-the-badge&color=0077B6](https://img.shields.io/github/followers/Samrudhi-J07?style=for-the-badge\&color=0077B6)"/>
+<br/>
 
-\<br/>\<br/>
+<img src="https://komarev.com/ghpvc/?username=Samrudhi-J07&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/Samrudhi-J07?label=FOLLOWERS&style=for-the-badge&color=0077B6"/>
+<img src="https://img.shields.io/github/stars/Samrudhi-J07?label=TOTAL%20STARS&style=for-the-badge&color=8A2BE2"/>
 
-\<a href="[https://samrudhi-j07.github.io/portfolio/](https://samrudhi-j07.github.io/portfolio/)">Portfolio\</a> ·
-\<a href="[https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/](https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/)">LinkedIn\</a> ·
-\<a href="[https://github.com/Samrudhi-J07](https://github.com/Samrudhi-J07)">GitHub\</a> ·
-\<a href="mailto\:samrudhi.jadhav071023\@gmail.com">Email\</a>
+<br/><br/>
 
-\<h3>✦ THINK. BUILD. INNOVATE. ✦\</h3>
+<a href="https://samrudhi-j07.github.io/portfolio/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-Visit_My_Website-8A2BE2?style=for-the-badge"/>
+</a>
+<a href="https://www.linkedin.com/in/samrudhi-jadhav-87962b3a2/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:samrudhi.jadhav071023@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<i>Transforming ideas into intelligent solutions through AI, Data and Technology.\</i>
+</div>
 
-\</div>
+---  
 
 
 <!-- ========================================================= -->
